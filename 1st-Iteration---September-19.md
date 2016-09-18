@@ -31,7 +31,7 @@ The main application will be Android based, the employees will be able to access
 Project Plan was made collaboratively and all the decisions were unanimous.
 ## Roles in Project
 * **Mihkel Vilismäe** - Project leader, Android app, database management
-* **Gert Vaikmäe** - Administrative Web interface
+* **Gert Vaikmäe** - Administration web interface
 * **Ainika Adamson** - Wiki management, recommendation algorithm design
 * **Tanel Tomson** - Recommendation algorithm design
 
