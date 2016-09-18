@@ -1,3 +1,5 @@
+# Project vision and functional requirements
+# Non-functional requirements
 # Project Plan
 ## Roles in Project
 * **Mihkel Vilismäe** - Project leader, database management, working on front- and back-end 
@@ -37,5 +39,5 @@ every team memeber has to satified with the outcome.
 * Final debugging
 * Time to fix unexpected shortcomings
 
-## Collaboration Infrastructure
-All of the documentation will be in the wiki, managed by Ainika
+# Collaboration Infrastructure - VCS, Wiki and Issue Tracker.
+Github will be used for all three requirements, documentation is managed by Ainika
