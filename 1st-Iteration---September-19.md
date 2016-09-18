@@ -1,6 +1,14 @@
 # Project vision and functional requirements
-# Non-functional requirements
-# Project Plan
+# **Non-functional requirements**
+* At least 90% of users say the application to be intuitive
+* The Android application should support Android 4.0 and newer versions
+* The Andorid application should support all screen resolutions
+* The Android application should act properly to the phone's notifications
+* The Android application should support Estonian and English  characters
+* The user interface for administrative purposes reacts within 3 seconds
+
+# **Project Plan**
+Project Plan was made collaboratively and all the decisions were unanimous.
 ## Roles in Project
 * **Mihkel Vilismäe** - Project leader, database management, working on front- and back-end 
 * **Gert Vaikmäe** - Administrator interface, working on front-end
@@ -39,5 +47,5 @@ every team memeber has to satified with the outcome.
 * Final debugging
 * Time to fix unexpected shortcomings
 
-# Collaboration Infrastructure - VCS, Wiki and Issue Tracker.
+# **Collaboration Infrastructure - VCS, Wiki and Issue Tracker**
 Github will be used for all three requirements, documentation is managed by Ainika
