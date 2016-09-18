@@ -8,10 +8,9 @@ The main application will be Android based, the employees will be able to access
 ## Functional requirements for Android application
 * User can create an account (using Facebook login or email and password)
 * User can see compulsory reading lists of various schools
-* User can see information (author, labels, publishing year etc) about books 
 * User can get reading recommendations based on selected criteria
 * A logged in user can save his chosen criteria (for later usage in the recommendation process)
-
+* User can see information (author, labels, publishing year etc) about the recommended books 
 
 ## Functional requirements for user interface for administrative purposes
 * Library employee can add new schools to the compulsory reading list
