@@ -1,14 +1,14 @@
 # **Project vision and functional requirements**
 ## Functional requirements for Android application
-* User can see different reading lists from various schools
+* User can see different reading lists of various schools
 * User can see information (author, labels, publishing year etc) about books 
 * User can log in and select favourite books
 * User can save a reading list of his/her own
-* User can get reading recommendations based on their interests and previous choices
+* User can get reading recommendations based on his/her interests and previous choices
 
 ## Functional requirements for user interface for administrative purposes
-* Library employee can add new books to schools compulsory reading list
-* Library emplyee can edit each school's mandatory reading list
+* Library employee can add new books to school's compulsory reading list
+* Library employee can edit each school's mandatory reading list
 * Library employee can add new books to the recommendations system
 * Library employee can edit information about books
 * Library employee can oversee accounts. 
@@ -55,7 +55,8 @@ every team memeber has to satified with the outcome.
 **Tasks for November**
 * Recomenndation's algorithm perfected
 * Android application development ready
-* Library workers can add/edit mandatory reading list and add book for recomenndation list
+* Library workers can add/edit mandatory reading list and add book for recommendation list
+* Possibility for user to log in, save and mark preferable books
 
 **Tasks for December**
 * Final debugging
