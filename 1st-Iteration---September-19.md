@@ -48,7 +48,7 @@ customer's wishes and requirements. We say that task is
 done when it is functioning as expected and we can find no bugs. 
 The team has divided the work into parts and assigned each part
 to one or more team members, however before customer review
-every team memeber has to satified with the outcome. 
+every team member has to satified with the outcome. 
 
 ## Scope
 **Tasks for October**
