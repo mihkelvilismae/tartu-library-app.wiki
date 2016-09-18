@@ -10,7 +10,7 @@ The main application will be Android based, the employees will be able to access
 * User can see compulsory reading lists of various schools
 * User can see information (author, labels, publishing year etc) about books 
 * User can get reading recommendations based on selected criteria
-* A logged in user can save his chosen criteria
+* A logged in user can save his chosen criteria (for later usage in the recommendation process)
 
 
 ## Functional requirements for user interface for administrative purposes
