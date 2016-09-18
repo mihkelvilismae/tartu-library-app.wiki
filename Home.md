@@ -7,4 +7,8 @@
 * Collaboration Infrastructure - Wiki
 * Collaboration Infrastructure - Issue Tracker
 
-[Link Text](https://github.com/taneltomson/tartu-library-app/wiki/1st-Iteration---September-19#project-vision-and-functional-requirements)
+[Project vision and functional requirements](https://github.com/taneltomson/tartu-library-app/wiki/1st-Iteration---September-19#project-vision-and-functional-requirements)
+
+[]()
+[]()
+[]()
