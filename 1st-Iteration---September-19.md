@@ -30,10 +30,10 @@ The main application will be Android based, the employees will be able to access
 # **Project Plan**
 Project Plan was made collaboratively and all the decisions were unanimous.
 ## Roles in Project
-* **Mihkel Vilismäe** - Project leader, database management, working on front- and back-end 
-* **Gert Vaikmäe** - Administrator interface, working on front-end
-* **Ainika Adamson** - Wiki management, algorithm design, back-end 
-* **Tanel Tomson** - Working on back-end, algorithm design
+* **Mihkel Vilismäe** - Project leader, Android app, database management
+* **Gert Vaikmäe** - Administrative Web interface
+* **Ainika Adamson** - Wiki management, recommendation algorithm design
+* **Tanel Tomson** - Recommendation algorithm design
 
 ## Communication means
 * Team: Skype, Facebook, Github
