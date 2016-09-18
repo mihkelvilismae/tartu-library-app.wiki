@@ -54,13 +54,13 @@ every team memeber has to satified with the outcome.
 ## Scope
 **Tasks for October**
 
-* Recomenndation's algorithm developed  
+* Recommendations algorithm developed  
 * User interface for mandatory reading list
 * First prototype for Android application
 * Database back-up
 
 **Tasks for November**
-* Recomenndation's algorithm perfected
+* Recommendations algorithm perfected
 * Android application development ready
 * Library workers can add/edit mandatory reading list and add book for recommendation list
 * Possibility for user to log in, save and mark preferable books
