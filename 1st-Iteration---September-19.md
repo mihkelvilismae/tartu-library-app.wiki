@@ -56,7 +56,7 @@ every team memeber has to satified with the outcome.
 * Recommendations algorithm developed  
 * User interface for mandatory reading list
 * First prototype for Android application
-* Database back-up
+* Establishing a connection to the existing library database
 
 **Tasks for November**
 * Recommendations algorithm perfected
