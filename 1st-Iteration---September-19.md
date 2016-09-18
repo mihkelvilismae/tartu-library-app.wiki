@@ -1,4 +1,4 @@
-**# Project vision and functional requirements**
+# **Project vision and functional requirements**
 ## Functional requirements for Android application
 * User can see different reading lists from various schools
 * User can see information (author, labels, publishing year etc) about books 
