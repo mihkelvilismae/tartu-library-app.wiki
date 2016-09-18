@@ -29,7 +29,7 @@ The main application will be Android based, the employees will be able to access
 
 ## Initial architectural choices
 
-The Android app will be created using the Android framework, the Web interface will be programmed in PHP using the Codeigniter framework. MySQL will be used as the database. The specific technology for the implementation of the recommendation algorithm will be determined in the future.
+The Android app will be created using the Android framework, the Web interface will be programmed in PHP using the Codeigniter framework. MySQL will be used as the database system. The specific technology for the implementation of the recommendation algorithm will be determined in the future.
 
 # **Project Plan**
 Project Plan was made collaboratively and all the decisions were unanimous.
