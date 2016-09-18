@@ -1,6 +1,9 @@
 # **Project vision and functional requirements**
 
 ## Project vision
+The application will help provide book recommendations and provide easy access to pupil's compulsory reading lists.
+The main application will be available to the public and is aimed mostly at younger readers. The administrative module will be used by library employees.
+The main application will be Android based, the employees will be able to access the administrative module using a Web interface.
 
 ## Functional requirements for Android application
 * User can see different reading lists of various schools
