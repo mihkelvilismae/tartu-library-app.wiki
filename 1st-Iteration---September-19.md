@@ -7,8 +7,8 @@ The main application will be Android based, the employees will be able to access
 
 ## Functional requirements for Android application
 * User can create an account (using Facebook login or email and password)
-* User can see compulsory reading lists of various schools
-* User can get reading recommendations based on selected criteria
+* User can see compulsory reading lists of specific classes in the chosen school
+* User can get reading recommendations based on various selected criteria (such as age, search keywords, previously liked books etc)
 * A logged in user can save his chosen criteria (for later usage in the recommendation process)
 * User can see information (author, labels, publishing year etc) about the recommended books 
 
