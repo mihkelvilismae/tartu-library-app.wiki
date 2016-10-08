@@ -2,6 +2,7 @@
 
 **There are THREE main views: School, Grade and Book view.**
 
+For functional requirements and numeration, see [here] (https://github.com/taneltomson/tartu-library-app/wiki/Functional-requirements)
 ### School view - administrator can add, edit and remove information about schools 
 
 *  Administrator can see list of schools, clicking on the school takes user to grade view. Outcome: see all schools  whose readin lists system contains. (2.1) (2.5)
