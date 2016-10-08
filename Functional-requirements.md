@@ -93,9 +93,9 @@
 
 ## General functional requirements
 - Back button works on every page (user does not have to repeat inquiries)
-- Application supports mobile resolutions HERE::::::::
+- Application supports mobile resolution 640dp x 480dp and higher
 - \*Application could save mandatory reading list accompanied by detailed book's information alongside with reading recommendations into users mobile phone so they would be accessible without internet connection.\*
-- \*Support different android versions: Konkreetsed versioonid või versioonivahemikud välja tuua ja rakenduse toimivuses veenduda!\*
+- \*Support different android versions: 4.0 and higher\*
 - \*Error messages when application is used without internet connection\*
 - \*Do we have a Google Play account where to upload this application?\*
 
