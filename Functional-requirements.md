@@ -37,13 +37,13 @@
 
 ## Functionality of administrative environment
 
-### Management of administrative accounts (only master administrative)
-- Can see list of administrators with their name, e-mail (@mailto link) \* time when last logged in \*
-- Add new administrative account: input e-mail address, receive link where user can set password, input real name and create valid account. 
-- Remove administrative account.
-- Edit administrative account(e-mail, name).
+### Administrative accounts management (only allowed for Super User)
+- Can see list of administrative users with their name, e-mail (@mailto link) \* time when last logged in \*
+- Add new administrative user account: input e-mail address, receive link where user can set password, input real name and create valid account. 
+- Remove administrative user account.
+- Edit administrative user account(e-mail, name).
 - Change account's type (master or regular administrator)
-- At least one master administrative account has to be always present - cannot be removed nor changed to regular administrator account.
+- At least one super user account has to be always present - cannot be removed nor changed to master user account.
 
 ### Mandatory reading list management (school view)
 - List of schools (name, classes, \* contact information, number of mandatory books \*)
