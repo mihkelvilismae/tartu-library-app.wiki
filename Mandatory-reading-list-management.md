@@ -22,9 +22,11 @@
 
 ### Book view - administrator can add, edit and remove information about books
 
-* User clicks on 'Add' button, sheet appears, where user can input book's information. Outcome: user can add books for each grade in the reading list. 
+* User clicks on 'Add' button, sheet appears, where user can input book's information (title, year, label, author). Outcome: user can add books for each grade in the reading list. 
 
-* User clicks on 'Edit' button, sheet appears, where user can input book's information. Outcome: user can update already existing books in the system. 
+* User clicks on 'Edit' button, sheet appears, where user can input book's information (title, year, label, author). Outcome: user can update already existing books in the system. 
 
 * Administrator can click on 'Remove' button. User should select book and press button 'OK'. Outcome: user can delete books that are not int he reading list anymore
+
+* Administrator can click on 'Search' button. User should select filters (such as keywords, title, author) and input their parameters. Press 'OK' will display results. Outcome: user can search for books via different parameters. 
 
