@@ -45,7 +45,7 @@
 - Change account's type (master or regular administrator)
 - At least one master administrative account has to be always present - cannot be removed nor changed to regular administrator account.
 
-### Mandatory reading list management
+### Mandatory reading list management (school view)
 - List of schools (name, classes, \* contact information, number of mandatory books \*)
 - Add school to the list (name of school, add classes, \*contact information\*).
 - Change school's information (see previous requirement)
@@ -55,7 +55,7 @@
 - Remove classes from school 
 
 
-### Mandatory reading list management (each class in school)
+### Mandatory reading list management (grade view)
 - Mandatory reading list for each class
 - Add book(s) to each grade's reading list
 - Remove book(s) from each grade's reading list- 
