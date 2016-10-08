@@ -12,7 +12,7 @@
 - Managing the accounts of library employees (add, edit, remove)
 - Same rights as regular administrator
 
-### Regular administrator-s rights:
+### Regular administrator's rights:
 - School management (add, edit, remove)
 - Mandatory reading list management (add, edit, remove books)
 - Keywords, labels for books(add, edit, remove)
