@@ -38,7 +38,7 @@
 ## Functionality of administrative environment
 [For additional explenations click here](https://github.com/taneltomson/tartu-library-app/wiki/Use-Cases)
 
-### Administrative accounts management (only allowed for Super User) (1)
+### Administrative accounts management (only allowed for Super User) [(1)](https://github.com/taneltomson/tartu-library-app/wiki/Administrative-accounts-management)
 *   Can see list of administrative users with their name, e-mail (@mailto link) \* time when last logged in \* (1.1)
 *    Add new administrative user account: input e-mail address, receive link where user can set password, input real name and create valid account. (1.2)
 *     Remove administrative user account. (1.3)
@@ -46,7 +46,7 @@
 *    Change account's type (master or regular administrator) (1.5)
 *   At least one super user account has to be always present - cannot be removed nor changed to master user account. (1.6)
 
-### Mandatory reading list management (school  and grade view) (2)
+### Mandatory reading list management (school  and grade view) [(2)](https://github.com/taneltomson/tartu-library-app/wiki/Mandatory-reading-list-management)
 *  List of schools (name, classes, \* contact information, number of mandatory books \*) (2.1)
 *  Add school to the list (name of school, add classes, \*contact information\*). (2.2)
 *  Change school's information (see previous requirement) (2.3)
@@ -56,14 +56,14 @@
 *  Remove classes from school (2.7)
 
 
-### Mandatory reading list management (book view) (3)
+### Mandatory reading list management (book view) [(3)](https://github.com/taneltomson/tartu-library-app/wiki/Mandatory-reading-list-management)
 *   Mandatory reading list for each class (3.1)
 *   Add book(s) to each grade's reading list (3.2)
 *   Remove book(s) from each grade's reading list (3.3)  
 *   \*Copy reading list from one grade to another?\* (3.4)
 *   \*Add several books to compulsory reading list at once\* (3.5)
 
-### Book labels/keywords management (4)
+### Book labels/keywords management [(4)](https://github.com/taneltomson/tartu-library-app/wiki/Mandatory-reading-list-management)
 *  List of books (book information, assigned labels) (4.1)
 *  Add label(s) (4.2)
 *  Remove label(s) (4.3)
