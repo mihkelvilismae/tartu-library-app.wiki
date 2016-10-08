@@ -28,5 +28,5 @@
 
 * Administrator can click on 'Remove' button. User should select book and press button 'OK'. Outcome: user can delete books that are not int he reading list anymore
 
-* Administrator can click on 'Search' button. User should select filters (such as keywords, title, author) and input their parameters. Press 'OK' will display results. Outcome: user can search for books via different parameters. 
+* Administrator can click on 'Search' button. User should select filters (such as keywords, title, author) and input their parameters. Pressing 'OK' will display results. Outcome: user can search for books via different parameters. 
 
