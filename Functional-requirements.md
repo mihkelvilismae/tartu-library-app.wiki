@@ -36,6 +36,7 @@
 - Name of the label (probably will use standard keywords from the database)
 
 ## Functionality of administrative environment
+[For additional explenations click here](https://github.com/taneltomson/tartu-library-app/wiki/Use-Cases)
 
 ### Administrative accounts management (only allowed for Super User)
 - Can see list of administrative users with their name, e-mail (@mailto link) \* time when last logged in \*
@@ -45,7 +46,7 @@
 - Change account's type (master or regular administrator)
 - At least one super user account has to be always present - cannot be removed nor changed to master user account.
 
-### Mandatory reading list management (school view)
+### Mandatory reading list management (school  and grade view)
 - List of schools (name, classes, \* contact information, number of mandatory books \*)
 - Add school to the list (name of school, add classes, \*contact information\*).
 - Change school's information (see previous requirement)
@@ -55,7 +56,7 @@
 - Remove classes from school 
 
 
-### Mandatory reading list management (grade view)
+### Mandatory reading list management (book view)
 - Mandatory reading list for each class
 - Add book(s) to each grade's reading list
 - Remove book(s) from each grade's reading list- 
