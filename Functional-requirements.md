@@ -38,38 +38,38 @@
 ## Functionality of administrative environment
 [For additional explenations click here](https://github.com/taneltomson/tartu-library-app/wiki/Use-Cases)
 
-### Administrative accounts management (only allowed for Super User)
-- Can see list of administrative users with their name, e-mail (@mailto link) \* time when last logged in \*
-- Add new administrative user account: input e-mail address, receive link where user can set password, input real name and create valid account. 
-- Remove administrative user account.
-- Edit administrative user account(e-mail, name).
-- Change account's type (master or regular administrator)
-- At least one super user account has to be always present - cannot be removed nor changed to master user account.
+### Administrative accounts management (only allowed for Super User) (1)
+*   Can see list of administrative users with their name, e-mail (@mailto link) \* time when last logged in \* (1.1)
+*    Add new administrative user account: input e-mail address, receive link where user can set password, input real name and create valid account. (1.2)
+*     Remove administrative user account. (1.3)
+*    Edit administrative user account(e-mail, name). (1.4)
+*    Change account's type (master or regular administrator) (1.5)
+*   At least one super user account has to be always present - cannot be removed nor changed to master user account. (1.6)
 
-### Mandatory reading list management (school  and grade view)
-- List of schools (name, classes, \* contact information, number of mandatory books \*)
-- Add school to the list (name of school, add classes, \*contact information\*).
-- Change school's information (see previous requirement)
-- Remove school from system
-- List of classes
-- Add classes to school
-- Remove classes from school 
+### Mandatory reading list management (school  and grade view) (2)
+*  List of schools (name, classes, \* contact information, number of mandatory books \*) (2.1)
+*  Add school to the list (name of school, add classes, \*contact information\*). (2.2)
+*  Change school's information (see previous requirement) (2.3)
+*  Remove school from system (2.4)
+*   List of classes (2.5)
+*  Add classes to school (2.6)
+*  Remove classes from school (2.7)
 
 
-### Mandatory reading list management (book view)
-- Mandatory reading list for each class
-- Add book(s) to each grade's reading list
-- Remove book(s) from each grade's reading list- 
-- \*Copy reading list from one grade to another?\*
-- \*Add several books to compulsory reading list at once\*
+### Mandatory reading list management (book view) (3)
+*   Mandatory reading list for each class (3.1)
+*   Add book(s) to each grade's reading list (3.2)
+*   Remove book(s) from each grade's reading list (3.3)  
+*   \*Copy reading list from one grade to another?\* (3.4)
+*   \*Add several books to compulsory reading list at once\* (3.5)
 
-### Book labels/keywords management
-- List of books (book information, assigned labels)
-- Add label(s)
-- Remove label(s)
-- Search books via different parameters (\*title, year, author, label\*)
-- Autocomplete in search (automatic recommendations when searching)
-- \*Add one or several labels at once for multiple books - for all that search finds. (e.q. label 'it-education' for all Bob Martin's books)\*
+### Book labels/keywords management (4)
+*  List of books (book information, assigned labels) (4.1)
+*  Add label(s) (4.2)
+*  Remove label(s) (4.3)
+*  Search books via different parameters (\*title, year, author, label\*) (4.4)
+*  Autocomplete in search (automatic recommendations when searching) (4.5)
+*  \*Add one or several labels at once for multiple books - for all that search finds. (e.q. label 'it-education' for all Bob Martin's books)\* (4.6)
 
 ### TODO:
 - **To generate reading recommendations based on gender and age we need reading preferences from lots of readers (difficult, unlikely) or it is needed to add books manually for each target group (e.q. 12-14, Harry Potter). Could it be done by keywords (less work for library employees)? Age based book recommenndations should be a point of discussion **
