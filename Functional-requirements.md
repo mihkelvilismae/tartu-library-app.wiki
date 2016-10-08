@@ -71,36 +71,36 @@
 - \*Add one or several labels at once for multiple books - for all that search finds. (e.q. label 'it-education' for all Bob Martin's books)\*
 
 ### TODO:
-- **Et anda lugemissoovitusi näiteks vanuse ja soo põhjal, oleks tarvis kas suurt kogust lugejate eelistusi (keeruline, vähetõenäoline) või eeldab see töötajate käsitsi n-ö sihtgruppidele raamatute lisamist (a'la 12-14 T - Harry Potter). Kas seda saaks märksõnadega katta (vähem käsitööd raamatukogu töötajatele, vähem segadust)? Ühesõnaga vanuse järgi raamatusoovituste saamise backend läbi arutada**
+- **To generate reading recommendations based on gender and age we need reading preferences from lots of readers (difficult, unlikely) or it is needed to add books manually for each target group (e.q. 12-14, Harry Potter). Could it be done by keywords (less work for library employees)? Age based book recommenndations should be a point of discussion **
 
-# Mobiilirakendus
+# Android application
 
-## Rakenduse käivitamine
-- Kui varem on rakendust kasutatud, laetakse kasutaja eelistused (kool, raamatute otsimise filtrid jms)
+## Start application
+- If previously used, last used preferences will be used (school, search filters, etc)
 
-## Oma kohustusliku kirjanduse vaatamine
-- Esmalt kooli (ja klassi) valimine. Valik salvestatakse lokaalselt kasutaja telefoni.
-- Kui varem vaadatud, laeb automaatselt sama kooli \*(klassi)\* nimekirja
-- Kohustusliku kirjanduse raamatute nimekirja kuvamine, lingid raamatute lisainfo lehele
+## See your own mandatory reading list
+- Choose school (and grade). Selection will be saved locally into user's mobile
+- If previously searched, load automatically samel school's \*(grade)\* list
+- Display mandatory reading list, links for books additional information page
 
-## Lugemissoovitused
-- Võimalus leida mõn(dad)e konkreetsete raamatutega sarnaseid teisi raamatuid (baseerub sisestatud märksõnadel, aga ka autoril, žanril jms)
-- Võimalus otsida raamatuid, millel on otsitavad märksõnad
-- Võimalus otsida soovitatud raamatuid vanusegruppide põhjal (\*eelkooliealine, algkool, põhikool, gümnaasium - nimekiri kooskõlastamisel\*). Otsing baseerub vanuselistel märksõnadel
+## Reading recommendations
+- Find similar books (based on labels, author, genre, etc)
+- Search books via labels
+- Search books via age groups  (\*pre-school, primary, basic, secondary schol- list in coordination\*). Search is based on age-specifc labels
 
-## Raamatu täpsema informatsiooni vaatamine (nii kohustusliku kirjanduse nimekirjas oleva raamatu kohta, aga ka soovitatud raamatute kohta)
-- \*Kuvab raamatu kohta olemasolevat informatsiooni. Täpsed andmed, mida kuvatakse, selguvad kui pääseme andmetele ligi.\*
+## See book's additional information (for both, books in compulsory reading list and recommended books as well)
+- \*Displays existing information, exact information to be portrayed will become clear when we can see the data.\*
 
-## Üldised funktsionaalsed nõuded
-- Tagasi nupp toimib igal lehel, sealhulgas ei pea päringuid jms uuesti tegema
-- Rakendus toetab kümmet enamlevinud mobiiliresolutsiooni (see list kusagilt leida)
-- \*Rakendus võiks salvestada kohustusliku kirjanduse nimekirja, täpsema info nende raamatute kohta ja ka mõned lugemissoovitused koos täpsema infoga, kasutaja telefoni, et neid saaks ka ilma võrguta vaadata.\*
-- \*Erinevate androidi versioonide toetamine TODO: Konkreetsed versioonid või versioonivahemikud välja tuua ja rakenduse toimivuses veenduda!\*
-- \*Rakenduse veateated olukorras, kus nt kasutatakse ilma internetiühenduseta\*
-- \*Kas meil on Google Play konto, kuhu rakendus üles laadida, olemas?\*
+## General functional requirements
+- Back button works on every page (user does not have to repeat inquiries)
+- Application supports mobile resolutions HERE::::::::
+- \*Application could save mandatory reading list accompanied by detailed book's information alongside with reading recommendations into users mobile phone so they would be accessible without internet connection.\*
+- \*Support different android versions: Konkreetsed versioonid või versioonivahemikud välja tuua ja rakenduse toimivuses veenduda!\*
+- \*Error messages when application is used without internet connection\*
+- \*Do we have a Google Play account where to upload this application?\*
 
 ### TODO:
-- Google Play konto, kuhu rakendus laadida?
+- Google Play account, where to upload application?
 
 ### TODO (IDEAS):
-- Juhul kui me saame raamatu pealkirjad ka inglise keeles, saaksime andmeid tohutult juurde - näiteks inglisekeelseid arvustusi; sarnaste raamatute vihjeid jms veebist otsida.
+- If we could get book titles also in English, we would would have much more data to use
