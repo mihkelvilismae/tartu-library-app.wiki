@@ -1,5 +1,7 @@
 **Applies only to Super Users.**
 
+For functional requirements, see [here](https://github.com/taneltomson/tartu-library-app/wiki/Functional-requirements)
+
 Super user can manage other administrators' accounts. (1)
 
 * Click button 'Users'. System displays all administrative users (their name, email) in a list. (1.1)
