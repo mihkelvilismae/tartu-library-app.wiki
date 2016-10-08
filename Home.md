@@ -6,3 +6,4 @@
 * [Collaboration Infrastructure - VCS](https://github.com/taneltomson/tartu-library-app/wiki/1st-Iteration---September-19#collaboration-infrastructure---vcs-wiki-and-issue-tracker)
 * [Collaboration Infrastructure - Wiki](https://github.com/taneltomson/tartu-library-app/wiki/1st-Iteration---September-19#collaboration-infrastructure---vcs-wiki-and-issue-tracker)
 * [Collaboration Infrastructure - Issue Tracker](https://github.com/taneltomson/tartu-library-app/wiki/1st-Iteration---September-19#collaboration-infrastructure---vcs-wiki-and-issue-tracker)
+* [Functional requirements](https://github.com/taneltomson/tartu-library-app/wiki/Functional-requirements)
