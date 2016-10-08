@@ -1,1 +1,2 @@
-Use cases for this iteration
+This iteration was mostly based on developing administrative environment. Some of the use cases are here.... 
+[Valmis on BOLDI-s](https://github.com/taneltomson/tartu-library-app/wiki/Mandatory-reading-list-management)
