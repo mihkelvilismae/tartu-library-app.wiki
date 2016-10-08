@@ -8,11 +8,11 @@
 
 ## Users in administrative environment
 
-### Master administrator - e.q. Super User's rights:
+### Master administrator's (Super User) rights:
 - Managing the accounts of library employees (add, edit, remove)
-- Same rights as regular administrator
+- Same rights as master user's
 
-### Regular administrator's rights:
+### Regular administrator's (Master user) rights:
 - School management (add, edit, remove)
 - Mandatory reading list management (add, edit, remove books)
 - Keywords, labels for books(add, edit, remove)
