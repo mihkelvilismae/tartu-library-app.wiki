@@ -4,70 +4,71 @@
 
 \* - on lahtine - tuleb täpsustada, kas on tarvis/mõtet
 
-# Administratiivne keskkond (veebirakendus)
+# Administrative enivornment(web-site)
 
-## Administratiivkeskkonna kasutajad
+## Users in administrative environment
 
-### Ülemadministraatori konto õigused:
-- Haldavad raamatukogutöötajate kontosid (saab neid luua ja kustutada)
-- Samuti kõik tavalise administraatori õigused
+### Master administrator - e.q. Super User's rights:
+- Managing the accounts of library employees (add, edit, remove)
+- Same rights as regular administrator
 
-### Administraatorite kontode õigused:
-- Koolide haldus (lisamine, kustutamine, muutmine)
-- Kooli kohustusliku kirjanduse haldus (raamatute lisamine, kustutamine, muutmine)
-- Raamatute märksõnade haldus (lisamine, kustutamine, muutmine)
-- Mobiilirakenduse kasutajakontode haldus (kustutamine, muutmine)
+### Regular administrator-s rights:
+- School management (add, edit, remove)
+- Mandatory reading list management (add, edit, remove books)
+- Keywords, labels for books(add, edit, remove)
+- Android application accounts's management (edit, remove)
 
-## Süsteemis hoitavad andmed
+## Data held in the system
 
-### Ülem- ja administraatorikontode andmed
-- Meiliaadress (kasutatakse sisselogimiseks)
-- Parool (kasutatakse sisselogimiseks, hoitakse ainult tagasipööramatut räsi)
-- Pärisnimi (konto omaniku hõlpsaks tuvastamiseks)
-- Konto tüüp (kas ülem- või tavaadministraator)
+### Master and regular administrator's information
+- E-mail(used for logging in)
+- Password(used for logging in, only hash is kept)
+- User's real name(to identify account's user)
+- Account's type (regular or master administrator)
 
-### Koolide (mille kohustusliku kirjanduse nimekirja hoimame) andmed
-- Kooli nimi
-- Kooli kontakandmed
-- Nimekiri kooli klassidest
-- Nimekiri raamatutest, mis kooli iga klassi kohustuslikku kirjandusse kuulub
+### School(whose reading list the system contains) information
+- School name
+- Contact information (eq address, email, mobile nr)
+- List of classes
+- Mandatory reading lists for each grade
 
-### Raamatute märksõnade andmed
-- Märksõna nimi (võib-olla saame andmebaasist standardsed märksõnad)
+### Book labels/keywords
+- Name of the label (probably will use standard keywords from the database)
 
-## Administratiivkeskkonna funktsionaalsus
+## Functionality of administrative environment
 
-### Administraatorikontode haldamine (ainult ülemadministraator)
-- Näeb nimekirja administraatoritest, kus on nende nimi, meiliaadress (@mailto lingina) \*ja viimase sisselogimise aeg.\*
-- Saab luua uue administraatorikonto: selleks sisestab meiliaadressi, millele saadetakse link, kus saab määrata parooli, sisestada oma pärisnime ning sellega konto luua.
-- Saab administraatorikontosid kustutada.
-- Saab muuta administraatorikonto andmeid (nimi, meiliaadress).
-- Saab muuta konto tüüpi (ülem- bõi tavaadministraator).
-- Vähemalt üks ülemadministraatorikonto peab jääma alles - viimast ei saa kustutada/tavaadministraatoriks tagandada.
+### Management of administrative accounts (only master administrative)
+- Can see list of administrators with their name, e-mail (@mailto link) \* time when last logged in \*
+- Add new administrative account: input e-mail address, receive link where user can set password, input real name and create valid account. 
+- Remove administrative account.
+- Edit administrative account(e-mail, name).
+- Change account's type (master or regular administrator)
+- At least one master administrative account has to be always present - cannot be removed nor changed to regular administrator account.
 
-### Kohustusliku kirjanduse koolide nimekirja haldamine
-- Nimekiri koolidest (kooli nimi, kooli klasside loend \*kooli kontakt, kohustusliku kirjanduse raamatute arv\*).
-- Kooli lisamine nimekirja (kooli nimi, võimalus kohe klasse ka sisestada, \*kooli kontakt\*).
-- Kooli andmete muutmine (eelmise punkti andmed).
-- Kooli süsteemist kustutamine
-- Nimekiri kooli klassidest
-- Koolile klassi(de) lisamine
-- Kooli klassi(de) kustutamine
+### Mandatory reading list management
+- List of schools (name, classes, \* contact information, number of mandatory books \*)
+- Add school to the list (name of school, add classes, \*contact information\*).
+- Change school's information (see previous requirement)
+- Remove school from system
+- List of classes
+- Add classes to school
+- Remove classes from school 
 
-### Kooli klassi kohustusliku kirjanduse raamatute nimekirja haldamine
-- Nimekiri konkreetse klassi kohustuslikust kirjandusest
-- Raamatu(te) lisamine klassi kohustusliku kirjanduse nimekirja
-- Raamatu(te) eemaldamine klassi kohustusliku kirjanduse nimekirjast
-- \*Võimalus klassist klassi raamatute listi kopeerida?\*
-- \*Võimalus klassile hulgi kohustusliku kirjanduse raamatuid lisada\*
 
-### Raamatute märksõnade haldamine
-- Nimekiri raamatutest (raamatu andmed, raamatule määratud märksõnad)
-- Märksõna(de) lisamine
-- Märksõna(de) raamatult eemaldamine
-- Raamatu leidmiseks otsing erinevate väärtuste (\*pealkiri, aasta, autor, märksõna\*) järgi
-- Raamatu otsimisel automaatsed soovitused (autocomplete)
-- \*Võimalus lisada märksõna või mitu märksõna korraga paljudele raamatutele - kõigile, mis otsingu tulemusel leitakse (nt märksõna "it-õpetus" kõigile Bob Martini raamatutele)\*
+### Mandatory reading list management (each class in school)
+- Mandatory reading list for each class
+- Add book(s) to each grade's reading list
+- Remove book(s) from each grade's reading list- 
+- \*Copy reading list from one grade to another?\*
+- \*Add several books to compulsory reading list at once\*
+
+### Book labels/keywords management
+- List of books (book information, assigned labels)
+- Add label(s)
+- Remove label(s)
+- Search books via different parameters (\*title, year, author, label\*)
+- Autocomplete in search (automatic recommendations when searching)
+- \*Add one or several labels at once for multiple books - for all that search finds. (e.q. label 'it-education' for all Bob Martin's books)\*
 
 ### TODO:
 - **Et anda lugemissoovitusi näiteks vanuse ja soo põhjal, oleks tarvis kas suurt kogust lugejate eelistusi (keeruline, vähetõenäoline) või eeldab see töötajate käsitsi n-ö sihtgruppidele raamatute lisamist (a'la 12-14 T - Harry Potter). Kas seda saaks märksõnadega katta (vähem käsitööd raamatukogu töötajatele, vähem segadust)? Ühesõnaga vanuse järgi raamatusoovituste saamise backend läbi arutada**
