@@ -1,8 +1,4 @@
-*** IN TRANSLATION, WIP ***
-
-06.10 14:00 Täpsustame nõudeid
-
-\* - on lahtine - tuleb täpsustada, kas on tarvis/mõtet
+\* - is yet to be confirmed with the client
 
 # Administrative enivornment(web-site)
 
