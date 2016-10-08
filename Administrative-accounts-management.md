@@ -1,3 +1,5 @@
+Applies only for Super Users
+
 ### View One:
 Administrator can see list of schools, clicking on the school take user to grade view. 
 
