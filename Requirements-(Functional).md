@@ -72,7 +72,7 @@
 
 # Android application
 
-See mockups [here!] (https://github.com/taneltomson/tartu-library-app/wiki/Mockups-for-Android-application)
+**See mockups [here!] (https://github.com/taneltomson/tartu-library-app/wiki/Mockups-for-Android-application)**
 ## Start application
 - If previously used, last used preferences will be used (school, search filters, etc)
 
