@@ -52,7 +52,7 @@
 *  Remove classes from school (2.7)
 
 
-### Mandatory reading list management (book view) [(3)](https://github.com/taneltomson/tartu-library-app/wiki/Mandatory-reading-list-management)
+### Mandatory reading list management (book view) [(3)](https://github.com/taneltomson/tartu-library-app/wiki/Use-cases:-Mandatory-reading-list-management)
 *   Mandatory reading list for each class (3.1)
 *   Add book(s) to each grade's reading list (3.2)
 *   Remove book(s) from each grade's reading list (3.3)  
