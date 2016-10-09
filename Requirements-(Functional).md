@@ -72,15 +72,16 @@
 
 # Android application
 
+See mockups [here!] (https://github.com/taneltomson/tartu-library-app/wiki/Mockups-for-Android-application)
 ## Start application
 - If previously used, last used preferences will be used (school, search filters, etc)
 
-## See your own mandatory reading list
+## See your own mandatory reading list (Mockups A2, A3, A4 and A6)
 - Choose school (and grade). Selection will be saved locally into user's mobile
 - If previously searched, load automatically samel school's \*(grade)\* list
 - Display mandatory reading list, links for books additional information page
 
-## Reading recommendations
+## Reading recommendations (Mockup B10)
 - Find similar books (based on labels, author, genre, etc)
 - Search books via labels
 - Search books via age groups  (\*pre-school, primary, basic, secondary schol- list in coordination\*). Search is based on age-specifc labels
