@@ -59,7 +59,7 @@
 *   \*Copy reading list from one grade to another?\* (3.4)
 *   \*Add several books to compulsory reading list at once\* (3.5)
 
-### Book labels/keywords management [(4)](https://github.com/taneltomson/tartu-library-app/wiki/Mandatory-reading-list-management)
+### Book labels/keywords management [(4)](https://github.com/taneltomson/tartu-library-app/wiki/Use-cases:-Mandatory-reading-list-management)
 *  List of books (book information, assigned labels) (4.1)
 *  Add label(s) (4.2)
 *  Remove label(s) (4.3)
