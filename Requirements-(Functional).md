@@ -34,7 +34,7 @@
 ## Functionality of administrative environment
 [For additional explenations click here](https://github.com/taneltomson/tartu-library-app/wiki/Use-Cases)
 
-### Administrative accounts management (only allowed for Super User) [(1)](https://github.com/taneltomson/tartu-library-app/wiki/Administrative-accounts-management)
+### Administrative accounts management (only allowed for Super User) [(1)](https://github.com/taneltomson/tartu-library-app/wiki/Use-cases:-Administrative-accounts-management)
 *   Can see list of administrative users with their name, e-mail (@mailto link) \* time when last logged in \* (1.1)
 *    Add new administrative user account: input e-mail address, receive link where user can set password, input real name and create valid account. (1.2)
 *     Remove administrative user account. (1.3)
@@ -42,7 +42,7 @@
 *    Change account's type (master or regular administrator) (1.5)
 *   At least one super user account has to be always present - cannot be removed nor changed to master user account. (1.6)
 
-### Mandatory reading list management (school  and grade view) [(2)](https://github.com/taneltomson/tartu-library-app/wiki/Mandatory-reading-list-management)
+### Mandatory reading list management (school  and grade view) [(2)](https://github.com/taneltomson/tartu-library-app/wiki/Use-cases:-Mandatory-reading-list-management)
 *  List of schools (name, classes, \* contact information, number of mandatory books \*) (2.1)
 *  Add school to the list (name of school, add classes, \*contact information\*). (2.2)
 *  Change school's information (see previous requirement) (2.3)
