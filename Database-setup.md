@@ -1,0 +1,36 @@
+MySQL is used for the database. The name of the database is: sp-db
+
+The database contains the following tables:
+
+CREATE TABLE school (
+        id int(11) NOT NULL AUTO_INCREMENT,
+        name varchar(50) NOT NULL,
+        phone varchar(10) NOT NULL,
+        email varchar(50) NOT NULL,
+        PRIMARY KEY (id)
+);
+
+CREATE TABLE class (
+        id int(11) NOT NULL AUTO_INCREMENT,
+        school_id int (11) NOT NULL,
+        name varchar(20) NOT NULL,
+        PRIMARY KEY (id),
+        FOREIGN KEY (school_id) REFERENCES school(id)
+);
+
+CREATE TABLE book (
+        id int(11) NOT NULL AUTO_INCREMENT,
+        title varchar(100) NOT NULL,
+        author varchar(100) NOT NULL,
+        year varchar(4) NOT NULL,
+        PRIMARY KEY (id)
+);
+
+CREATE TABLE reading_list (
+        id int(11) NOT NULL AUTO_INCREMENT,
+        class_id int(11) NOT NULL,
+        book_id int(11) NOT NULL,
+        PRIMARY KEY (id),
+        FOREIGN KEY (class_id) REFERENCES class(id),
+        FOREIGN KEY (book_id) REFERENCES book(id)
+);
