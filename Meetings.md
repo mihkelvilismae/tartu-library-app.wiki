@@ -5,4 +5,4 @@
 * 06.10.2016 Asko - Director - Mihkel ja Tanel
    - TODO: kirjutada kohtumisest
 
-## * varsti, näiteks reedel, vöiks Küllikesega kokkusaamisele minna. Mihkel ja Ainika lähevad, ntx?
+## * varsti, näiteks reedel, vöiks Küllikesega kokkusaamisele minna, see on seotud andnebaasidega. Kes veel tulevad kaasa minuga?
