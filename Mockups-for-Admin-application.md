@@ -1,7 +1,9 @@
 
-[Example list](https://docs.google.com/drawings/d/1xdfHt4OztgCo41pnqD55Tl0SB6x7N53vMufBpamZ1Mk/edit?usp=sharing)
+[Example of a list](https://docs.google.com/drawings/d/1xdfHt4OztgCo41pnqD55Tl0SB6x7N53vMufBpamZ1Mk/edit?usp=sharing)
 
-[Example edit](https://docs.google.com/drawings/d/1cWMFzlvwO87z1P3juwQrNU8QA3iA_hXcjWGsdNhBwog/edit?usp=sharing)
+[Example of an edit page](https://docs.google.com/drawings/d/1cWMFzlvwO87z1P3juwQrNU8QA3iA_hXcjWGsdNhBwog/edit?usp=sharing)
+
+[Left sidebar]()
 
 [Schools](https://docs.google.com/drawings/d/1jU1QP7nzxGDPSPid2LsLJaVfmL5ZvvG5pB01DRcNgCY/edit?usp=sharing)
 
