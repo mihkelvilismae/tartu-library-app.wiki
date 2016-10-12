@@ -1,10 +1,5 @@
-## Coming soon... 
 
-Preliminary version is here:
-https://docs.google.com/drawings/d/1OMKO9T3EMuuMjqPwvW1iYKr3Zvdd4Xk32f2k-jZfAD8/edit?usp=sharing
-
-Example list:
-https://docs.google.com/drawings/d/1xdfHt4OztgCo41pnqD55Tl0SB6x7N53vMufBpamZ1Mk/edit?usp=sharing
+[Example list:](https://docs.google.com/drawings/d/1xdfHt4OztgCo41pnqD55Tl0SB6x7N53vMufBpamZ1Mk/edit?usp=sharing)
 
 Example edit:
 https://docs.google.com/drawings/d/1cWMFzlvwO87z1P3juwQrNU8QA3iA_hXcjWGsdNhBwog/edit?usp=sharing
