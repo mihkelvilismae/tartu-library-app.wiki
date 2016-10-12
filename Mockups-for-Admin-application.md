@@ -3,7 +3,7 @@
 
 [Example of an edit page](https://docs.google.com/drawings/d/1cWMFzlvwO87z1P3juwQrNU8QA3iA_hXcjWGsdNhBwog/edit?usp=sharing)
 
-[Left sidebar]()
+[Left sidebar](https://docs.google.com/drawings/d/1ptt5_Nj3ly9pdyweP3EBuiyqSUpeen4djtXcjvR5G5A/edit?usp=sharing)
 
 [Schools](https://docs.google.com/drawings/d/1jU1QP7nzxGDPSPid2LsLJaVfmL5ZvvG5pB01DRcNgCY/edit?usp=sharing)
 
