@@ -1,3 +1,3 @@
 - Download XAMPP
-- das
-- ada
+- Open C:\Windows\System32\drivers\etc and edit the "hosts" file and add the line "127.0.0.1 tvp.local"
+- 
