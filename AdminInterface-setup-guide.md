@@ -5,12 +5,15 @@
 - Scroll down to the following lines:
 
 > DocumentRoot "C:/xampp/htdocs"
-> <Directory "C:/xampp/htdocs">
+
+> &lt;Directory "C:/xampp/htdocs"&gt;
+
 
 - And replace the directory with the repository location:
 
 > DocumentRoot "C:/.../AdminInterface"
-> <Directory "C:/.../AdminInterface">
+
+> &lt;Directory "C:/.../AdminInterface"&gt;
 
 - Start the Apache and MySQL modules.
 - [Create database tables](https://github.com/mihkelvilismae/tartu-library-app/wiki/Database-setup)
