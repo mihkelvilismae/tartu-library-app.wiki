@@ -1,6 +1,7 @@
-MySQL is used for the database. The name of the database is: sp-db
-
-The database contains the following tables:
+- After starting XAMPP and starting apache and mysql modules click the Admin button next to the mysql module.
+- Create a new database on the right side.
+- Name the database "sp-db" and for the collation "utf8_unicode_ci".
+- Click on the SQL tab and paste the following SQL commands and click Go.
 
 CREATE TABLE school (
         id int(11) NOT NULL AUTO_INCREMENT,
