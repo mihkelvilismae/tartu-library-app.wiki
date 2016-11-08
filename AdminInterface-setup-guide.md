@@ -1,5 +1,5 @@
 - Clone repository
-- Download and install [XAMPP](https://www.apachefriends.org/download.html)
+- Download and install [XAMPP 7.0.9](https://www.apachefriends.org/download.html)
 - Start XAMPP
 - Click on the config button that is next to the apache module and click the first one (httpd.conf).
 - Scroll down to the following lines:
