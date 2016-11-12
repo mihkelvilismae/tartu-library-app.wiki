@@ -16,4 +16,11 @@
 > &lt;Directory "C:/.../AdminInterface"&gt;
 
 - Start the Apache and MySQL modules.
+
+- If you use another hostname for the project, you need to set it in AdminInterface/application/config/config.php by replacing 
+'http://localhost/' with your hostname
+in $config['base_url'] = 'http://localhost/';  
+For example:
+$config['base_url'] = 'http://tartu-library-app.local/';
+
 - [Create database tables](https://github.com/mihkelvilismae/tartu-library-app/wiki/Database-setup)
