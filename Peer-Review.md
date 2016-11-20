@@ -1,4 +1,4 @@
-Our peer review was done for application called 'PDF to EPUB Converter'. It was determined that the application corresponds to the requirements rather well and also was easily accessible. We made some recommendations to make the application more user-friendly. Those recommendations can been seen under section 'Acceptance tests'.
+Our peer review was done for application called 'PDF to EPUB Converter'. It was determined that the application corresponds to the requirements rather well and also was easily accessible. We made some recommendations to make the application more user-friendly. Those recommendations can been seen under section 'Acceptance testing'.
 
 ## Code review
 ## Installation testing
