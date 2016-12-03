@@ -33,21 +33,23 @@
 
 ## Functionality of administrative environment
 [For additional explenations click here](https://github.com/taneltomson/tartu-library-app/wiki/Use-Cases)
+There are four type of views in administrative environment: users, schools, classes and book list. 
+In user view, one can add users with required parameters of first name, last name, mobile number, email address and whether he or she is administrator or not. There is also functionality to edit and delete users. In School view one can add schools by required parameters of name, telephone number and email adddres. There is functionality to edit and delete schools from the list as well. In Class view one can add schools by required parameters of class name and school. There is also functionality to edit and delete already existing classes. In book list view one can add books to certain grade by parameters of class, school and book name. 
 
-### Administrative accounts management (only allowed for Super User) [(1)](https://github.com/taneltomson/tartu-library-app/wiki/Use-cases:-Administrative-accounts-management)
-*   Can see list of administrative users with their name, e-mail (@mailto link) \* time when last logged in \* (1.1)
-*    Add new administrative user account: input e-mail address, receive link where user can set password, input real name and create valid account. (1.2)
-*     Remove administrative user account. (1.3)
-*    Edit administrative user account(e-mail, name). (1.4)
-*    Change account's type (master or regular administrator) (1.5)
+### Administrative accounts management[(1)](https://github.com/taneltomson/tartu-library-app/wiki/Use-cases:-Administrative-accounts-management)
+*   Can see list of administrative users with their name, e-mail (@mailto link)(1.1)
+*   Add new administrative user account: input e-mail address, receive link where user can set password, input real name and create valid account. (1.2)
+*   Remove administrative user account. (1.3)
+*   Edit administrative user account(e-mail, name). (1.4)
+*   Change account's type (master or regular administrator) (1.5)
 *   At least one super user account has to be always present - cannot be removed nor changed to master user account. (1.6)
 
 ### Mandatory reading list management (school  and grade view) [(2)](https://github.com/taneltomson/tartu-library-app/wiki/Use-cases:-Mandatory-reading-list-management)
-*  List of schools (name, classes, \* contact information, number of mandatory books \*) (2.1)
+*  List of schools (name, classes, telephone number, email address) (2.1)
 *  Add school to the list (name of school, add classes, \*contact information\*). (2.2)
 *  Change school's information (see previous requirement) (2.3)
 *  Remove school from system (2.4)
-*   List of classes (2.5)
+*  List of classes (2.5)
 *  Add classes to school (2.6)
 *  Remove classes from school (2.7)
 
@@ -56,19 +58,6 @@
 *   Mandatory reading list for each class (3.1)
 *   Add book(s) to each grade's reading list (3.2)
 *   Remove book(s) from each grade's reading list (3.3)  
-*   \*Copy reading list from one grade to another?\* (3.4)
-*   \*Add several books to compulsory reading list at once\* (3.5)
-
-### Book labels/keywords management [(4)](https://github.com/taneltomson/tartu-library-app/wiki/Use-cases:-Mandatory-reading-list-management)
-*  List of books (book information, assigned labels) (4.1)
-*  Add label(s) (4.2)
-*  Remove label(s) (4.3)
-*  Search books via different parameters (\*title, year, author, label\*) (4.4)
-*  Autocomplete in search (automatic recommendations when searching) (4.5)
-*  \*Add one or several labels at once for multiple books - for all that search finds. (e.q. label 'it-education' for all Bob Martin's books)\* (4.6)
-
-### TODO:
-- **To generate reading recommendations based on gender and age we need reading preferences from lots of readers (difficult, unlikely) or it is needed to add books manually for each target group (e.q. 12-14, Harry Potter). Could it be done by keywords (less work for library employees)? Age based book recommenndations should be a point of discussion **
 
 # Android application
 
@@ -96,8 +85,3 @@
 - \*Error messages when application is used without internet connection\*
 - \*Do we have a Google Play account where to upload this application?\*
 
-### TODO:
-- Google Play account, where to upload application?
-
-### TODO (IDEAS):
-- If we could get book titles also in English, we would would have much more data to use
