@@ -4,22 +4,19 @@
 
 ## Users in administrative environment
 
-### Master administrator's (Super User) rights:
-- Managing the accounts of library employees (add, edit, remove)
-- Same rights as master user's
-
-### Regular administrator's (Master user) rights:
-- School management (add, edit, remove)
-- Mandatory reading list management (add, edit, remove books)
-- Keywords, labels for books(add, edit, remove)
-- Android application accounts's management (edit, remove)
+### Administrator's (Super User) rights:
+- Add, edit, remove users
+- Add, edit, remove schools
+- Add, edit, remove classes of school
+- Add, edit, remove books to/from classes. 
 
 ## Data held in the system
 
-### Master and regular administrator's information
-- E-mail(used for logging in)
+### Administrator's information
+- E-mail
+- Telephone number
 - Password(used for logging in, only hash is kept)
-- User's real name(to identify account's user)
+- User's real name(first and last name)
 - Account's type (regular or master administrator)
 
 ### School(whose reading list the system contains) information
@@ -28,8 +25,6 @@
 - List of classes
 - Mandatory reading lists for each grade
 
-### Book labels/keywords
-- Name of the label (probably will use standard keywords from the database)
 
 ## Functionality of administrative environment
 [For additional explenations click here](https://github.com/taneltomson/tartu-library-app/wiki/Use-Cases)
@@ -70,10 +65,9 @@ In user view, one can add users with required parameters of first name, last nam
 - If previously searched, load automatically samel school's \*(grade)\* list
 - Display mandatory reading list, links for books additional information page
 
-## Reading recommendations (Mockup B10)
+## Filter for books - search by keywords (Mockup B10)
 - Find similar books (based on labels, author, genre, etc)
-- Search books via labels
-- Search books via age groups  (\*pre-school, primary, basic, secondary schol- list in coordination\*). Search is based on age-specifc labels
+- Search books via keywords
 
 ## See book's additional information (for both, books in compulsory reading list and recommended books as well)
 - \*Displays existing information, exact information to be portrayed will become clear when we can see the data.\*
