@@ -37,7 +37,16 @@ CREATE TABLE reading_list (
         FOREIGN KEY (book_id) REFERENCES book(id)
 );
 
-CREATE TABLE account ( id int(11) NOT NULL AUTO_INCREMENT, firstname varchar(50) NOT NULL, lastname varchar(50) NOT NULL, email varchar(50) NOT NULL, pass varchar(20) NOT NULL, phone varchar(10) NOT NULL, is_admin tinyint(1) NOT NULL, PRIMARY KEY (id) );
+CREATE TABLE account (
+       id int(11) NOT NULL AUTO_INCREMENT,
+       firstname varchar(50) NOT NULL,
+       lastname varchar(50) NOT NULL,
+       email varchar(50) NOT NULL,
+       pass varchar(20) NOT NULL,
+       phone varchar(10) NOT NULL,
+       is_admin tinyint(1) NOT NULL,
+       PRIMARY KEY (id)
+);
 
 CREATE TABLE keyword (
         id int(11) NOT NULL AUTO_INCREMENT,
