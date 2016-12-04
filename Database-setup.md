@@ -13,6 +13,21 @@ CREATE TABLE reading_list ( id int(11) NOT NULL AUTO_INCREMENT, class_id int(11)
 
 CREATE TABLE account ( id int(11) NOT NULL AUTO_INCREMENT, firstname varchar(50) NOT NULL, lastname varchar(50) NOT NULL, email varchar(50) NOT NULL, pass varchar(20) NOT NULL, phone varchar(10) NOT NULL, is_admin tinyint(1) NOT NULL, PRIMARY KEY (id) );
 
+CREATE TABLE keyword (
+        id int(11) NOT NULL AUTO_INCREMENT,
+        name varchar(20) NOT NULL,
+        PRIMARY KEY (id)
+);
+
+CREATE TABLE book_keyword (
+        id int(11) NOT NULL AUTO_INCREMENT,
+        book_id int(11) NOT NULL,
+        keyword_id int(11) NOT NULL,
+        PRIMARY KEY (id),
+        FOREIGN KEY (book_id) REFERENCES book(id),
+        FOREIGN KEY (keyword_id) REFERENCES keyword(id)
+);
+
 INSERT INTO `school` (`id`, `name`, `phone`, `email`) VALUES
 (1, 'MHG', '7361920', 'kool@mhg.tartu.ee'),
 (2, 'Jõgevamaa Gümnaasium   ', '56813034', 'kool@gymnaasium.ee'),
