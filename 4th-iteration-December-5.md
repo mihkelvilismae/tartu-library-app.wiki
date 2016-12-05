@@ -8,3 +8,5 @@
 * Administrator interface [update] (https://github.com/mihkelvilismae/tartu-library-app/issues/48)
 * Greenhouse [working] (https://github.com/mihkelvilismae/tartu-library-app/issues/47)
 * Android book list [view] (https://github.com/mihkelvilismae/tartu-library-app/issues/46)
+* Performance [tests] (https://github.com/mihkelvilismae/tartu-library-app/issues/55)
+* Keywords to administrative [interface] (https://github.com/mihkelvilismae/tartu-library-app/issues/56)
