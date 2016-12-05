@@ -9,4 +9,4 @@
 * [3rd Iteration November 6](https://github.com/mihkelvilismae/tartu-library-app/wiki/3rd-Iteration---November-6th)
 
 ## Fourth iteraton by December 5
-* [5th Iteration December 5](https://github.com/mihkelvilismae/tartu-library-app/wiki/4th-iteration-December-5)
+* [4th Iteration December 5](https://github.com/mihkelvilismae/tartu-library-app/wiki/4th-iteration-December-5)
