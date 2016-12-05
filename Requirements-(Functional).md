@@ -25,11 +25,20 @@
 - List of classes
 - Mandatory reading lists for each grade
 
+### Books
+- Author's name
+- Year
+- Genre
+- Labels
+- Language
+- Title
 
 ## Functionality of administrative environment
 [For additional explenations click here](https://github.com/taneltomson/tartu-library-app/wiki/Use-Cases)
-There are four type of views in administrative environment: users, schools, classes and book list. 
-In user view, one can add users with required parameters of first name, last name, mobile number, email address and whether he or she is administrator or not. There is also functionality to edit and delete users. In School view one can add schools by required parameters of name, telephone number and email adddres. There is functionality to edit and delete schools from the list as well. In Class view one can add schools by required parameters of class name and school. There is also functionality to edit and delete already existing classes. In book list view one can add books to certain grade by parameters of class, school and book name. 
+There are four main types of views in administrative environment: users, schools, classes and book list. 
+In user view, one can add users with required parameters of first name, last name, mobile number, email address and whether he or she is administrator or not. There is also functionality to edit and delete users. In School view one can add schools by required parameters of name, telephone number and email adddres. There is functionality to edit and delete schools from the list as well. In Class view one can add schools by required parameters of class name and school. There is also functionality to edit and delete already existing classes. In book list view one can add books to certain grade by parameters of class, school, and book name, label, language and year. 
+
+Additionally there are less significant views for keywords, authors and genres. In author view one can add, edit and remove new label. In genre view one can add, edit and remove new genre and in author view one can add, edit and remove authors.
 
 ### Administrative accounts management[(1)](https://github.com/taneltomson/tartu-library-app/wiki/Use-cases:-Administrative-accounts-management)
 *   Can see list of administrative users with their name, e-mail (@mailto link)(1.1)
