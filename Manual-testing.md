@@ -1,4 +1,4 @@
-# Manual testig.
+# Manual testing
 We are testing on Google Chrome's latest version the administrative interface. Here are listed exact steps how to test each view and their use cases. To check if evertyhing is okay we use google dev tools and check console. 
 
 ### User: Add
