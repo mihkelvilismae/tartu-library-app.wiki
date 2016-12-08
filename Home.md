@@ -1,4 +1,9 @@
 # **Welcome to the tartu-library-app wiki!**
+
+Guide for manual testing:
+* Administrative interface manual testing [guide] (https://github.com/mihkelvilismae/tartu-library-app/wiki/Manual-testing)
+* Testing non-functional requirements [guide] (https://github.com/mihkelvilismae/tartu-library-app/wiki/Testing-non-functional-requirements)
+
 ## First iteraton by September 19
 * [1st Iteration September 19](https://github.com/taneltomson/tartu-library-app/wiki/1st-Iteration---September-19)
 
