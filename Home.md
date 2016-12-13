@@ -1,5 +1,6 @@
 # **Welcome to the tartu-library-app wiki!**
 Project summary is [here] (https://github.com/mihkelvilismae/tartu-library-app/wiki/Project-Summary)
+
 Guide for manual testing:
 * Administrative interface manual testing [guide] (https://github.com/mihkelvilismae/tartu-library-app/wiki/Manual-testing)
 * Testing non-functional requirements [guide] (https://github.com/mihkelvilismae/tartu-library-app/wiki/Testing-non-functional-requirements)
